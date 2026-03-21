@@ -2,18 +2,17 @@
 
 A desktop GUI application built using Python and PyQt5 that fetches and displays real-time weather information using the OpenWeatherMap API.
 
-## 🚀 Features
-- Search weather by city name
-- Displays temperature in Celsius
-- Shows weather description
-- User-friendly GUI built with PyQt5
-- Handles API and network errors gracefully
+## Features
+- GUI built using PyQt5
+- Fetches live weather data using OpenWeatherMap API
+- Error handling for API and network issues
+- Displays temperature, description, and emoji
 
-## 🛠️ Technologies Used
+## Tech Stack
 - Python
-- PyQt5 (GUI framework)
-- Requests (API calls)
-- OpenWeatherMap API
+- PyQt5
+- Requests
+- REST API
 
 ## 📦 Installation
 
